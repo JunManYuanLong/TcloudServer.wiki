@@ -4,4 +4,4 @@
 
 # Release Note
 
-[Release Note](https://github.com/bigbaser/TcloudServer/wiki/Release-Note)
+[Release Note](https://github.com/JunManYuanLong/TcloudServer/wiki/Release-Note)
